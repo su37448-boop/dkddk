@@ -1,0 +1,124 @@
+[
+  {
+    "id": "ramen",
+    "name": "계란 라면",
+    "price": 4500,
+    "type": "pot",
+    "steps": [
+      "water",
+      "noodle",
+      "soup",
+      "egg",
+      "scallion"
+    ],
+    "cook": 6.5,
+    "window": 6,
+    "color": "#f4a65e"
+  },
+  {
+    "id": "tteok",
+    "name": "매콤 떡볶이",
+    "price": 5500,
+    "type": "pot",
+    "steps": [
+      "water",
+      "sauce",
+      "ricecake",
+      "fishcake",
+      "scallion"
+    ],
+    "cook": 7.5,
+    "window": 6,
+    "color": "#ec744c"
+  },
+  {
+    "id": "udon",
+    "name": "어묵 우동",
+    "price": 6000,
+    "type": "pot",
+    "steps": [
+      "broth",
+      "udon",
+      "fishcake",
+      "scallion"
+    ],
+    "cook": 7,
+    "window": 6,
+    "color": "#e5ba79"
+  },
+  {
+    "id": "friedrice",
+    "name": "김치볶음밥",
+    "price": 7500,
+    "type": "pan",
+    "steps": [
+      "oil",
+      "kimchi",
+      "rice",
+      "egg",
+      "scallion"
+    ],
+    "cook": 7.5,
+    "window": 5.5,
+    "color": "#e99858"
+  },
+  {
+    "id": "dumpling",
+    "name": "노릇 군만두",
+    "price": 5000,
+    "type": "pan",
+    "steps": [
+      "oil",
+      "dumpling"
+    ],
+    "cook": 6,
+    "window": 5.5,
+    "color": "#eab774"
+  },
+  {
+    "id": "pancake",
+    "name": "허니 팬케이크",
+    "price": 6500,
+    "type": "pan",
+    "steps": [
+      "oil",
+      "batter",
+      "egg",
+      "syrup"
+    ],
+    "cook": 6.5,
+    "window": 5.5,
+    "color": "#edbd77"
+  },
+  {
+    "id": "soda",
+    "name": "자몽 에이드",
+    "price": 4000,
+    "type": "glass",
+    "steps": [
+      "ice",
+      "grapefruit",
+      "syrup",
+      "soda",
+      "mint"
+    ],
+    "cook": 3,
+    "window": 14,
+    "color": "#ff9d9d"
+  },
+  {
+    "id": "toast",
+    "name": "햄치즈 토스트",
+    "price": 6500,
+    "type": "pan",
+    "steps": [
+      "bread",
+      "ham",
+      "cheese",
+      "lettuce"
+    ],
+    "cook": 5.5,
+    "window": 6,
+    "color": "#e7b474"
+  }
+]

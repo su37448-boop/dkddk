@@ -1,0 +1,12 @@
+{
+  "name": "grapefruit-soda-kitchen-battle",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Grapefruit Soda's Kitchen - EASY, HARD and online BATTLE",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}
